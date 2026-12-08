@@ -1,0 +1,21 @@
+# SPDX-FileCopyrightText: None
+# SPDX-License-Identifier: CC0-1.0
+
+name: Update Linux
+
+on:
+  schedule:
+    - cron: "12 3 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: update-linux
+
+permissions: {}
+
+jobs:
+  update:
+    uses: nerves-containers/workflows/.github/workflows/kernel.yml@main
+    secrets:
+      UPDATE_APP_CLIENT_ID: ${{ secrets.UPDATE_APP_CLIENT_ID }}
+      UPDATE_APP_PRIVATE_KEY: ${{ secrets.UPDATE_APP_PRIVATE_KEY }}
