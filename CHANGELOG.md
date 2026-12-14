@@ -1,32 +1,36 @@
 # Changelog
 
-This project does NOT follow semantic versioning. The version increases as
-follows:
+This system has its own version numbers. When upstream releases a new version, this system bumps the same part of its version: major, minor or patch. Kernel updates and our own changes bump the patch version.
 
-1. Major version updates are breaking updates to the build infrastructure.
-   These should be very rare.
-2. Minor version updates are made for every major Buildroot release. This
-   may also include Erlang/OTP and Linux kernel updates. These are made four
-   times a year shortly after the Buildroot releases.
-3. Patch version updates are made for Buildroot minor releases, Erlang/OTP
-   releases, and Linux kernel updates. They're also made to fix bugs and add
-   features to the build infrastructure.
+Before v2.0.0, this system used the version numbers of nerves_system_x86_64. Their sections keep upstream's notes and are named after it, for example `nerves_system_x86_64 v1.0.0`.
 
-## v1.35.5
+## v2.0.0
+
+Based on [nerves_system_x86_64 v1.35.5](https://github.com/nerves-project/nerves_system_x86_64/releases/tag/v1.35.5). See its section below.
+
+* Changes
+  * Support Nerves 2.
+  * Enable the kernel options for legacy iptables and cgroup v1. Newer kernels make them opt-in, and balena-engine needs them.
+  * CI boots the system in QEMU and runs a container.
+
+* Package updates
+  * Linux 6.18.68
+
+## nerves_system_x86_64 v1.35.5
 
 This is a Linux kernel security release. It fixes CVE-2026-98232.
 
 * Package updates
   * Linux 6.18.66
 
-## v1.35.4
+## nerves_system_x86_64 v1.35.4
 
 This is an Erlang security and bug fix release.
 
 * Package updates
   * [nerves_system_br 1.35.5](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.35.5)
 
-## v1.35.3
+## nerves_system_x86_64 v1.35.3
 
 This is a security and bug fix release.
 
@@ -35,14 +39,14 @@ This is a security and bug fix release.
   * [Buildroot 2026.08.2](https://lore.kernel.org/buildroot/buildroot-2026.08.2-announce-1794940330@buildroot.org/T/)
   * [fwup 1.17.2](https://github.com/fwup-home/fwup/releases/tag/v1.17.2)
 
-## v1.35.2
+## nerves_system_x86_64 v1.35.2
 
 * Changes
   * Use Nerves 2 to create official system artifacts. Generated artifacts work
     on both Nerves 1 and Nerves 2 like in the previous release.
   * Publish SHA256 checksums (checksum.exs) to Hex.pm
 
-## v1.35.1
+## nerves_system_x86_64 v1.35.1
 
 This is a security and bug fix release.
 
@@ -50,7 +54,7 @@ This is a security and bug fix release.
   * [nerves_system_br 1.35.3](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.35.3)
   * [Buildroot 2026.08.1](https://lore.kernel.org/buildroot/buildroot-2026.08.1-announce-1792682049@buildroot.org/T/)
 
-## v1.35.0
+## nerves_system_x86_64 v1.35.0
 
 This is a major Buildroot update with security and feature updates throughout.
 
@@ -62,7 +66,7 @@ but your system might use something not tested by the officially supported ones.
   * [Buildroot 2026.08](https://lore.kernel.org/buildroot/878q5hf0yd.fsf@dell.be.48ers.dk/T/)
   * [Erlang/OTP 29.1.2](https://erlang.org/download/OTP-29.1.2.README.md)
 
-## v1.34.2
+## nerves_system_x86_64 v1.34.2
 
 This is a security and bug fix release.
 
@@ -72,7 +76,7 @@ This is a security and bug fix release.
 * Package updates
   * [nerves_system_br 1.34.4](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.34.4)
 
-## v1.34.1
+## nerves_system_x86_64 v1.34.1
 
 This is a security and bug fix release.
 
@@ -82,7 +86,7 @@ This is a security and bug fix release.
 * Package updates
   * [nerves_system_br 1.34.1](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.34.1)
 
-## v1.34.0
+## nerves_system_x86_64 v1.34.0
 
 This is a major update with security and feature updates throughout.
 
@@ -93,7 +97,7 @@ This is a major update with security and feature updates throughout.
   * linux 6.18.36
   * [Buildroot 2026.05](https://lore.kernel.org/buildroot/87fr2wpxhj.fsf@dell.be.48ers.dk/T/)
 
-## v1.33.5
+## nerves_system_x86_64 v1.33.5
 
 This is a security and bug fix release.
 
@@ -101,7 +105,7 @@ This is a security and bug fix release.
   * [nerves_system_br 1.33.9](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.33.9)
     * [Erlang/OTP 28.5.0.1](https://erlang.org/download/OTP-28.5.0.1.README.md)
 
-## v1.33.4
+## nerves_system_x86_64 v1.33.4
 
 This is a security and bug fix release.
 
@@ -112,7 +116,7 @@ This is a security and bug fix release.
   * [nerves_system_br 1.33.7](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.33.7)
     * [Erlang/OTP 28.5](https://erlang.org/download/OTP-28.5.README.md)
     * [fwup 1.16.0](https://github.com/fwup-home/fwup/releases/tag/v1.16.0)
-## v1.33.3
+## nerves_system_x86_64 v1.33.3
 
 This is a security update.
 
@@ -120,7 +124,7 @@ This is a security update.
   * [nerves_system_br 1.33.5](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.33.5)
     * [Erlang/OTP 28.4.2](https://erlang.org/download/OTP-28.4.2.README.md)
     * [Buildroot 2025.11.3](https://lore.kernel.org/buildroot/124c21a6-5810-495e-8b85-f3db41afa1a9@rnout.be/T/)
-## v1.33.2
+## nerves_system_x86_64 v1.33.2
 
 This is a security update.
 
@@ -129,7 +133,7 @@ This is a security update.
     * [Erlang/OTP 28.4.1](https://erlang.org/download/OTP-28.4.1.README.md)
     * [Buildroot 2025.11.2](https://lore.kernel.org/buildroot/de9c890a-760a-4e6d-86b8-f8e5000a07ff@rnout.be/T/)
 
-## v1.33.1
+## nerves_system_x86_64 v1.33.1
 
 This is a security/bug fix release.
 
@@ -141,7 +145,7 @@ This is a security/bug fix release.
     * [Erlang/OTP 28.3.1](https://erlang.org/download/OTP-28.3.1.README.md)
     * [Buildroot 2025.11.1](https://lore.kernel.org/buildroot/f6496994-b279-46f4-b554-7dbe2df92782@rnout.be/T/)
 
-## v1.33.0
+## nerves_system_x86_64 v1.33.0
 
 This is a major Buildroot update. It should be seamless for most users.
 
@@ -154,7 +158,7 @@ This is a major Buildroot update. It should be seamless for most users.
     * [nerves_heart 2.5.0](https://github.com/nerves-project/nerves_heart/releases/tag/v2.5.0)
     * [boardid 1.15.0](https://github.com/nerves-project/boardid/releases/tag/v1.15.0)
 
-## v1.32.0
+## nerves_system_x86_64 v1.32.0
 
 This is a major Erlang and Buildroot update. This updates from Erlang/OTP 27 to
 Erlang/OTP 28.
@@ -171,7 +175,7 @@ Erlang/OTP 28.
   * [Erlang/OTP 28.1.1](https://erlang.org/download/OTP-28.1.1.README.md)
   * [Buildroot 2025.05.2](https://lore.kernel.org/buildroot/7bed9b2e-a9d3-476b-84d6-61134e2f726f@rnout.be/T/)
 
-## v1.31.3
+## nerves_system_x86_64 v1.31.3
 
 This is an important security/bug fix that addresses Erlang CVEs for the ssh
 module (see Erlang release notes).
@@ -184,7 +188,7 @@ module (see Erlang release notes).
   * [Erlang/OTP 27.3.4.3](https://erlang.org/download/OTP-27.3.4.3.README.md)
   * [Buildroot 2025.02.6](https://lore.kernel.org/buildroot/b051d400-debc-4269-975a-b2992eed8d61@rnout.be/T/)
 
-## v1.31.2
+## nerves_system_x86_64 v1.31.2
 
 This is a security/bug fix release.
 
@@ -195,7 +199,7 @@ This is a security/bug fix release.
   * [Erlang/OTP 27.3.4.2](https://erlang.org/download/OTP-27.3.4.2.README.md)
   * [fwup 1.13.2](https://github.com/fwup-home/fwup/releases/tag/v1.13.2)
 
-## v1.31.1
+## nerves_system_x86_64 v1.31.1
 
 This is a security/bug fix release.
 
@@ -205,7 +209,7 @@ This is a security/bug fix release.
   * [erlinit 1.14.3](https://github.com/nerves-project/erlinit/releases/tag/v1.14.3)
   * [fwup 1.13.0](https://github.com/fwup-home/fwup/releases/tag/v1.13.0)
 
-## v1.31.0
+## nerves_system_x86_64 v1.31.0
 
 This is a major Buildroot update.
 
@@ -215,7 +219,7 @@ for additional information if you've forked this system.
 * Updated dependencies
   * [Buildroot 2025.02.1](https://lore.kernel.org/buildroot/60b8483c-b717-41ce-a406-bceb71c3a089@rnout.be/T/)
 
-## v1.30.1
+## nerves_system_x86_64 v1.30.1
 
 This is a security/bug fix update.
 
@@ -223,7 +227,7 @@ This is a security/bug fix update.
   * [Erlang/OTP 27.3.3](https://erlang.org/download/OTP-27.3.3.README)
   * [nerves_system_br v1.30.1](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.30.1)
 
-## v1.30.0
+## nerves_system_x86_64 v1.30.0
 
 This is a major Buildroot update.
 
@@ -237,7 +241,7 @@ for upgrade instructions if you've forked this system.
   * [Erlang/OTP 27.3](https://erlang.org/download/OTP-27.3.README.md)
   * [Buildroot 2024.11.2](https://lore.kernel.org/buildroot/87v7t3nyls.fsf@dell.be.48ers.dk/T/)
 
-## v1.29.1
+## nerves_system_x86_64 v1.29.1
 
 This is a security/bug fix update.
 
@@ -247,7 +251,7 @@ This is a security/bug fix update.
   * [Erlang/OTP 27.2](https://erlang.org/download/OTP-27.2.README)
   * [fwup v1.12.0](https://github.com/fwup-home/fwup/releases/tag/v1.12.0)
 
-## v1.29.0
+## nerves_system_x86_64 v1.29.0
 
 This is a major Erlang and Buildroot update.
 
@@ -263,7 +267,7 @@ for upgrade instructions if you've forked this system.
   * [Buildroot 2024.08.2](https://lore.kernel.org/buildroot/871pzex7gn.fsf@dell.be.48ers.dk/T/)
   * Linux 6.6.56
 
-## v1.28.1
+## nerves_system_x86_64 v1.28.1
 
 This is a security/bug fix update.
 
@@ -272,7 +276,7 @@ This is a security/bug fix update.
   * [Buildroot 2024.05.2](https://lore.kernel.org/buildroot/87zfpfh147.fsf@dell.be.48ers.dk/T/)
   * [Erlang/OTP 27.0.1](https://erlang.org/download/OTP-27.0.1.README)
 
-## v1.28.0
+## nerves_system_x86_64 v1.28.0
 
 This is a major Erlang and Buildroot.
 
@@ -295,7 +299,7 @@ for upgrade instructions if you've forked this system.
   * [Buildroot 2024.05](https://lore.kernel.org/buildroot/87bk46tjk2.fsf@dell.be.48ers.dk/T/)
   * [Erlang/OTP 27.0](https://erlang.org/download/OTP-27.0.README)
 
-## v1.27.1
+## nerves_system_x86_64 v1.27.1
 
 This is a security/bug fix update.
 
@@ -303,7 +307,7 @@ This is a security/bug fix update.
   * [Erlang/OTP 26.2.5](https://erlang.org/download/OTP-26.2.5.README)
   * [Buildroot 2024.02.1](https://lore.kernel.org/buildroot/87jzlp9u5e.fsf@48ers.dk/T/)
 
-## v1.27.0
+## nerves_system_x86_64 v1.27.0
 
 This is a major Buildroot update.
 
@@ -315,7 +319,7 @@ for upgrade instructions if you've forked this system.
   * [Buildroot 2024.02](https://lore.kernel.org/buildroot/87msrczp4z.fsf@48ers.dk/)
   * [Erlang/OTP 26.2.3](https://erlang.org/download/OTP-26.2.3.README)
 
-## v1.26.0
+## nerves_system_x86_64 v1.26.0
 
 This is a major Buildroot update.
 
@@ -327,7 +331,7 @@ for upgrade instructions if you've forked this system.
   * [nerves_system_br v1.26.1](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.26.1)
   * [Buildroot 2023.11.1](https://lore.kernel.org/buildroot/87cyu2k2gu.fsf@48ers.dk/T/)
 
-## v1.25.1
+## nerves_system_x86_64 v1.25.1
 
 This is a security/bug fix update.
 
@@ -335,7 +339,7 @@ This is a security/bug fix update.
   * [Erlang/OTP 26.2.1](https://erlang.org/download/OTP-26.2.1.README)
   * [nerves_heart 2.3.0](https://github.com/nerves-project/nerves_heart/releases/tag/v2.3.0)
 
-## v1.25.0
+## nerves_system_x86_64 v1.25.0
 
 This is a major Buildroot and toolchain update.
 
@@ -347,7 +351,7 @@ for upgrade instructions if you've forked this system.
   * [Buildroot 2023.08.4](https://lore.kernel.org/buildroot/87o7f6t7fs.fsf@48ers.dk/T/)
   * [Erlang/OTP 26.1.2](https://erlang.org/download/OTP-26.1.2.README)
 
-## v1.24.1
+## nerves_system_x86_64 v1.24.1
 
 This is a security/bug fix update.
 
@@ -356,7 +360,7 @@ This is a security/bug fix update.
   * [Erlang/OTP 26.1.1](https://erlang.org/download/OTP-26.1.1.README)
   * [Buildroot 2023.05.3](https://lore.kernel.org/buildroot/87h6ngup34.fsf@48ers.dk/T/)
 
-## v1.24.0
+## nerves_system_x86_64 v1.24.0
 
 This is a Buildroot version update that appears to mostly contain bug and
 security fixes. It should be a low risk upgrade from v1.23.2.
@@ -366,12 +370,12 @@ security fixes. It should be a low risk upgrade from v1.23.2.
   * [Buildroot 2023.05.2](https://lore.kernel.org/buildroot/87ledrkrpp.fsf@48ers.dk/T/), [2023.05.1](https://lore.kernel.org/buildroot/87351m8qm4.fsf@48ers.dk/T/), [2023.05](https://lore.kernel.org/buildroot/87r0qn2c77.fsf@48ers.dk/T/)
   * [Erlang/OTP 26.1](https://erlang.org/download/OTP-26.1.README)
 
-## v1.23.2
+## nerves_system_x86_64 v1.23.2
 
 * Updated dependencies
   * [nerves_system_br v1.23.3](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.23.3)
 
-## v1.23.1
+## nerves_system_x86_64 v1.23.1
 
 This is a bug and security fix update. It should be a low risk upgrade.
 
@@ -382,7 +386,7 @@ This is a bug and security fix update. It should be a low risk upgrade.
   * [nerves_system_br v1.23.2](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.23.2)
   * [Buildroot 2023.02.2](https://lore.kernel.org/buildroot/87y1je6wva.fsf@48ers.dk/T/)
 
-## v1.23.0
+## nerves_system_x86_64 v1.23.0
 
 This is a major update that brings in Erlang/OTP 26 and Buildroot 2023.02.2.
 
@@ -394,7 +398,7 @@ This is a major update that brings in Erlang/OTP 26 and Buildroot 2023.02.2.
   * [Buildroot 2023.02.2](https://lore.kernel.org/buildroot/87wn03ifbl.fsf@48ers.dk/T/)
   * [Erlang/OTP 26.0.2](https://erlang.org/download/OTP-26.0.2.README)
 
-## v1.22.2
+## nerves_system_x86_64 v1.22.2
 
 This is a bug and security fix update. It should be a low risk upgrade.
 
@@ -402,7 +406,7 @@ This is a bug and security fix update. It should be a low risk upgrade.
   * [nerves_system_br v1.22.5](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.22.5)
   * [Buildroot 2022.11.3](https://lore.kernel.org/buildroot/878rfuxbxx.fsf@dell.be.48ers.dk/T/)
 
-## v1.22.1
+## nerves_system_x86_64 v1.22.1
 
 This is a bug fix and Erlang version bump from 25.2 to 25.2.3. It should be a
 low risk upgrade from v1.22.0.
@@ -411,7 +415,7 @@ low risk upgrade from v1.22.0.
   * [nerves_system_br v1.22.3](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.22.3)
   * [Buildroot 2022.11.1](https://lore.kernel.org/buildroot/87ilh4dvax.fsf@dell.be.48ers.dk/T/#u)
 
-## v1.22.0
+## nerves_system_x86_64 v1.22.0
 
 This is a Buildroot version update that appears to mostly contain bug and
 security fixes. It should be a low risk upgrade to v1.21.2.
@@ -421,7 +425,7 @@ security fixes. It should be a low risk upgrade to v1.21.2.
   * [Buildroot 2022.11](http://lists.busybox.net/pipermail/buildroot/2022-December/656980.html)
   * GCC 12.2
 
-## v1.21.2
+## nerves_system_x86_64 v1.21.2
 
 * Changes
   * Two Buildroot patch updates and an Erlang minor version update
@@ -436,7 +440,7 @@ security fixes. It should be a low risk upgrade to v1.21.2.
   * [Buildroot 2022.08.3](https://lore.kernel.org/buildroot/87r0x7z5cw.fsf@dell.be.48ers.dk/T/#u)
   * [nerves_heart v2.0.2](https://github.com/nerves-project/nerves_heart/releases/tag/v2.0.2)
 
-## v1.21.1
+## nerves_system_x86_64 v1.21.1
 
 * Changes
   * Fix regression when building on x86_64 Linux where wrong toolchain was used.
@@ -446,7 +450,7 @@ security fixes. It should be a low risk upgrade to v1.21.2.
   * [nerves_system_br v1.21.2](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.21.2)
   * [Erlang/OTP 25.1.2](https://erlang.org/download/OTP-25.1.2.README)
 
-## v1.21.0
+## nerves_system_x86_64 v1.21.0
 
 * Changes
   * Support aarch64 Linux builds
@@ -458,7 +462,7 @@ security fixes. It should be a low risk upgrade to v1.21.2.
   * [Buildroot 2022.08.1](http://lists.busybox.net/pipermail/buildroot/2022-October/652816.html)
   * [Erlang/OTP 25.1.1](https://erlang.org/download/OTP-25.1.1.README)
 
-## v1.20.3
+## nerves_system_x86_64 v1.20.3
 
 * Updated dependencies
   * [nerves_system_br v1.20.6](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.20.6)
@@ -466,13 +470,13 @@ security fixes. It should be a low risk upgrade to v1.21.2.
   * [Buildroot 2022.05.2](http://lists.busybox.net/pipermail/buildroot/2022-August/650546.html)
   * Also see [Buildroot 2022.05.1 changes](http://lists.busybox.net/pipermail/buildroot/2022-July/647814.html)
 
-## v1.20.2
+## nerves_system_x86_64 v1.20.2
 
 * Updated dependencies
   * [nerves_system_br v1.20.4](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.20.4)
   * [Erlang/OTP 25.0.3](https://erlang.org/download/OTP-25.0.3.README)
 
-## v1.20.1
+## nerves_system_x86_64 v1.20.1
 
 * Fixes
   * Fix a Buildroot configuration error that caused a non-Nerves GCC 11.2
@@ -486,7 +490,7 @@ security fixes. It should be a low risk upgrade to v1.21.2.
 * Updated dependencies
   * Linux 5.4.204
 
-## v1.20.0
+## nerves_system_x86_64 v1.20.0
 
 This release updates to Buildroot 2022.05 and uses GCC 11.3 (from GCC 10.3).
 
@@ -495,7 +499,7 @@ This release updates to Buildroot 2022.05 and uses GCC 11.3 (from GCC 10.3).
   * [Buildroot 2022.05](http://lists.busybox.net/pipermail/buildroot/2022-June/644349.html)
   * [Erlang/OTP 25.0.2](https://erlang.org/download/OTP-25.0.2.README)
 
-## v1.19.0
+## nerves_system_x86_64 v1.19.0
 
 This release updates to Buildroot 2022.02.1 and OTP 25.0. While this should be
 an easy update for most projects, many programs have been updated. Please review
@@ -506,7 +510,7 @@ the changes in the updated dependencies for details.
   * [Buildroot 2022.02.1](http://lists.busybox.net/pipermail/buildroot/2022-April/640712.html). Also see [Buildroot 2022.02](http://lists.busybox.net/pipermail/buildroot/2022-March/638160.html)
   * [Erlang/OTP 25.0](https://erlang.org/download/OTP-25.0.README)
 
-## v1.18.4
+## nerves_system_x86_64 v1.18.4
 
 This release bumps Erlang to 24.3.2 and should be a low risk upgrade from the
 previous release.
@@ -514,7 +518,7 @@ previous release.
 * Updated dependencies
   * [nerves_system_br v1.18.6](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.18.6)
 
-## v1.18.3
+## nerves_system_x86_64 v1.18.3
 
 This is a Buildroot and Erlang bug and security fix release. It should be a low
 risk upgrade from the previous release.
@@ -522,7 +526,7 @@ risk upgrade from the previous release.
 * Updated dependencies
   * [nerves_system_br v1.18.5](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.18.5)
 
-## v1.18.2
+## nerves_system_x86_64 v1.18.2
 
 This is a Buildroot and Erlang bug fix release. It should be a low risk upgrade
 from the previous release.
@@ -536,7 +540,7 @@ from the previous release.
     should be possible to have them. E.g., ARM NEON support for CPUs that have
     it.
 
-## v1.18.1
+## nerves_system_x86_64 v1.18.1
 
 * Updated dependencies
   * [nerves_system_br v1.18.3](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.18.3)
@@ -545,7 +549,7 @@ from the previous release.
   * Programs that use OpenMP will run now. The OpenMP shared library
     (`libgomp.so`) was supplied by the toolchain, but not copied.
 
-## v1.18.0
+## nerves_system_x86_64 v1.18.0
 
 This release updates to Buildroot 2021.11 and OTP 24.2. If you have made a
 custom system, please review the `nerves_system_br` [release
@@ -565,20 +569,20 @@ notes](https://github.com/nerves-project/nerves_system_br/blob/v1.18.2/CHANGELOG
   * Use new build ORB on CircleCI. This ORB will shorten build times to fit in
     CircleCI's new free tier limits. Please update if building your own systems.
 
-## v1.17.3
+## nerves_system_x86_64 v1.17.3
 
 * Updated dependencies
   * [nerves_system_br v1.17.4](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.17.4)
   * [Buildroot 2021.08.2](http://lists.busybox.net/pipermail/buildroot/2021-November/628323.html)
   * [Erlang/OTP 24.1.7](https://erlang.org/download/OTP-24.1.7.README).
 
-## v1.17.2
+## nerves_system_x86_64 v1.17.2
 
 * Updated dependencies
   * [nerves_system_br v1.17.3](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.17.3)
   * [Erlang/OTP 24.1.4](https://erlang.org/download/OTP-24.1.4.README).
 
-## v1.17.1
+## nerves_system_x86_64 v1.17.1
 
 This is a security/bug fix patch release. It should be safe to update for
 everyone.
@@ -592,7 +596,7 @@ everyone.
   * Include software versioning and licensing info (see legal-info directory in
     artifact)
 
-## v1.17.0
+## nerves_system_x86_64 v1.17.0
 
 This release updates to Buildroot 2021.08 and OTP 24.1. If you have made a
 custom system off this one, please review the `nerves_system_br v1.17.0` release
@@ -602,7 +606,7 @@ notes.
   * [Buildroot 2021.08](http://lists.busybox.net/pipermail/buildroot/2021-September/622072.html)
   * [Erlang/OTP 24.1](https://erlang.org/download/OTP-24.1.README)
 
-## v1.16.2
+## nerves_system_x86_64 v1.16.2
 
 This release updates Erlang/OTP from 24.0.3 to 24.0.5 and Buildroot from 2021.05
 to 2021.05.1. Both of these are security/bug fix updates. This is expected to be
@@ -621,7 +625,7 @@ a safe upgrade from v1.16.1 for all users.
     variables. With it using `:gen_udp` to send/receive ICMP will "just work".
     It also makes it easier to add other sysctl variables if needed.
 
-## v1.16.1
+## nerves_system_x86_64 v1.16.1
 
 This release updates Nerves Toolchains to v1.4.3 and OTP 24.0.3. It should be safe for everyone to apply.
 
@@ -630,7 +634,7 @@ This release updates Nerves Toolchains to v1.4.3 and OTP 24.0.3. It should be sa
   * [Erlang/OTP 24.0.3](https://erlang.org/download/OTP-24.0.3.README)
   * [nerves toolchains v1.4.3](https://github.com/nerves-project/toolchains/releases/tag/v1.4.3)
 
-## v1.16.0
+## nerves_system_x86_64 v1.16.0
 
 This release updates to Buildroot 2021.05 and OTP 24.0.2. If you have made a
 custom system off this one, please review the `nerves_system_br v1.16.0` release
@@ -647,7 +651,7 @@ notes.
     before, the Nerves tooling strips all symbols from firmware images, so this
     won't make programs bigger.
 
-## v1.15.1
+## nerves_system_x86_64 v1.15.1
 
 This is a security/bug fix release that updates to Buildroot 2021.02.1 and OTP
 23.3.1. It should be safe for everyone to apply.
@@ -657,7 +661,7 @@ This is a security/bug fix release that updates to Buildroot 2021.02.1 and OTP
   * [Buildroot 2021.02](http://lists.busybox.net/pipermail/buildroot/2021-April/307970.html)
   * [Erlang/OTP 23.3.1](https://erlang.org/download/OTP-23.3.1.README)
 
-## v1.15.0
+## nerves_system_x86_64 v1.15.0
 
 This release updates to Buildroot 2021.02 and OTP 23.2.7. If you have made a
 custom system off this one, please review the `nerves_system_br v1.15.0` release
@@ -672,7 +676,7 @@ headers to enable use of cdev and eBPF. This won't affect most users.
   * [Erlang/OTP 23.2.7](https://erlang.org/download/OTP-23.2.7.README)
   * [nerves toolchains v1.4.2](https://github.com/nerves-project/toolchains/releases/tag/v1.4.2)
 
-## v1.14.0
+## nerves_system_x86_64 v1.14.0
 
 This release updates to Buildroot 2020.11.2, GCC 10.2 and OTP 23.2.4.
 
@@ -690,7 +694,7 @@ changes:
   * [Erlang/OTP 23.2.4](https://erlang.org/download/OTP-23.2.4.README)
   * [Nerves toolchains 1.4.1](https://github.com/nerves-project/toolchains/releases/tag/v1.4.1)
 
-## v1.13.4
+## nerves_system_x86_64 v1.13.4
 
 This is a bug fix release and contains no major changes.
 
@@ -698,7 +702,7 @@ This is a bug fix release and contains no major changes.
   * [nerves_system_br: bump to v1.13.7](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.13.7)
   * [Erlang/OTP 23.1.5](https://erlang.org/download/OTP-23.1.5.README)
 
-## v1.13.3
+## nerves_system_x86_64 v1.13.3
 
 This release includes a patch release update to [Buildroot
 2020.08.2](http://lists.busybox.net/pipermail/buildroot/2020-November/296830.html).
@@ -707,12 +711,12 @@ This release includes a patch release update to [Buildroot
   * [nerves_system_br: bump to v1.13.5](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.13.5)
   * [erlinit 1.9.0](https://github.com/nerves-project/erlinit/releases/tag/v1.9.0)
 
-## v1.13.2
+## nerves_system_x86_64 v1.13.2
 
 * Fixes
   * Adds `libnl` back to support VintageNet
 
-## v1.13.1
+## nerves_system_x86_64 v1.13.1
 
 The main change in this release is to bump the Linux kernel to 5.4. This follows
 similar updates to Linux 5.4 across the official Nerves systems. Please review
@@ -731,7 +735,7 @@ the `linux-5.4.defconfig` for changes.
   * Running images using the `run_qemu.sh` script works again. This is unsupported,
     but may be useful as a start for running images via qemu.
 
-## v1.13.0
+## nerves_system_x86_64 v1.13.0
 
 This release updates to [Buildroot
 2020.08](http://lists.busybox.net/pipermail/buildroot/2020-September/290797.html) and OTP 23.1.1.
@@ -746,7 +750,7 @@ This release updates to [Buildroot
   * Added support for updating the root filesystem using firmware patches.
     See the [firmware patch docs](https://nerves.hexdocs.pm/experimental-features.html#content) for more information.
 
-## v1.12.2
+## nerves_system_x86_64 v1.12.2
 
 This release updates to [Buildroot
 2020.05.1](http://lists.busybox.net/pipermail/buildroot/2020-July/287824.html)
@@ -768,14 +772,14 @@ and OTP 23.0.3 which are both bug fix releases.
   * Fixed old references to the `-Os` compiler flag. All C/C++ code will default
     to using `-O2` now.
 
-## v1.12.1
+## nerves_system_x86_64 v1.12.1
 
 * Fixes
   * Remove `nerves_system_linter` from hex package. This fixes mix dependency
     errors in projects that reference systems with different
     `nerves_system_linter` dependency specs.
 
-## v1.12.0
+## nerves_system_x86_64 v1.12.0
 
 This release updates the system to use Buildroot 2020.05 and Erlang/OTP 23.
 Please see the respective release notes for updates and deprecations in both
@@ -785,14 +789,14 @@ projects for changes that may affect your application.
   * [nerves_system_br v1.12.0](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.12.0)
   * [Erlang/OTP 23.0.2](https://erlang.org/download/OTP-23.0.2.README)
 
-## v1.11.2
+## nerves_system_x86_64 v1.11.2
 
 * Updated dependencies
   * [nerves_system_br v1.11.4](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.11.4)
   * Erlang 22.3.4.1
   * fwup 1.7.0
 
-## v1.11.1
+## nerves_system_x86_64 v1.11.1
 
 * Updated dependencies
   * [nerves_system_br v1.11.2](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.11.2)
@@ -801,7 +805,7 @@ projects for changes that may affect your application.
   * fwup 1.6.0 - xdelta3/VCDIFF patch support
   * Enable unixodbc so that Erlang's odbc application can be used in projects
 
-## v1.11.0
+## nerves_system_x86_64 v1.11.0
 
 This release updates Buildroot to 2020.02 and upgrades gcc from 8.3 to 9.2.
 While this is a minor version bump due to the Buildroot release update, barring
@@ -812,13 +816,13 @@ advanced usage of Nerves, this is a straightforward update from v1.10.2.
   * linux 4.19.108
   * Erlang 22.2.8
 
-## v1.10.2
+## nerves_system_x86_64 v1.10.2
 
 * Updated dependencies
   * [nerves_system_br v1.10.2](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.10.2)
   * Erlang 22.2.4
 
-## v1.10.1
+## nerves_system_x86_64 v1.10.1
 
 * Enhancements
   * Set `expand=true` on the application data partition. This will only take
@@ -831,7 +835,7 @@ advanced usage of Nerves, this is a straightforward update from v1.10.2.
   * [nerves_system_br v1.10.1](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.10.1)
   * Erlang 22.2.3
 
-## v1.10.0
+## nerves_system_x86_64 v1.10.0
 
 This release updates Buildroot to 2019.11 with security and bug fix updates
 across Linux packages. Enables dnsd, udhcpd and ifconfig in the default
@@ -847,7 +851,7 @@ See the `nerves_system_br` notes for details.
   * Sync filesystem config with other Nerves systems
   * Enable Linux software watchdog
 
-## v1.9.2
+## nerves_system_x86_64 v1.9.2
 
 This release updates Buildroot to 2019.08.2 with security and bug fix updates
 across Linux packages. See the `nerves_system_br` notes for details.
@@ -856,7 +860,7 @@ Erlang/OTP is now at 22.1.7.
 * Updated dependencies
   * [nerves_system_br v1.9.5](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.9.5)
 
-## v1.9.1
+## nerves_system_x86_64 v1.9.1
 
 This release pulls in security and bug fix updates from `nerves_system_br`.
 Erlang/OTP is now at 22.1.1.
@@ -864,7 +868,7 @@ Erlang/OTP is now at 22.1.1.
 * Updated dependencies
   * [nerves_system_br v1.9.4](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.9.4)
 
-## v1.9.0
+## nerves_system_x86_64 v1.9.0
 
 This release updates Buildroot to 2019.08 with security and bug fix updates
 across Linux packages. See the `nerves_system_br` notes for details.
@@ -872,17 +876,17 @@ across Linux packages. See the `nerves_system_br` notes for details.
 * Updated dependencies
   * [nerves_system_br v1.9.2](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.9.2)
 
-## v1.8.2
+## nerves_system_x86_64 v1.8.2
 
 * Updated dependencies
   * [nerves_system_br v1.8.5](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.8.5)
 
-## v1.8.1
+## nerves_system_x86_64 v1.8.1
 
 * Updated dependencies
   * [nerves_system_br v1.8.4](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.8.4)
 
-## v1.8.0
+## nerves_system_x86_64 v1.8.0
 
 This release
 
@@ -897,7 +901,7 @@ See the nerves_system_br and toolchain release notes for more information.
   * [nerves_system_br v1.8.2](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.8.2)
   * [nerves_toolchain_arm_unknown_linux_gnueabihf v1.2.0](https://github.com/nerves-project/toolchains/releases/tag/v1.2.0)
 
-## v1.7.2
+## nerves_system_x86_64 v1.7.2
 
 * Bux fixes
   * Add TAR option `--no-same-owner` to fix errors when untarring artifacts as
@@ -905,7 +909,7 @@ See the nerves_system_br and toolchain release notes for more information.
 * Updated dependencies
   * [nerves_system_br v1.7.2](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.7.2)
 
-## v1.7.1
+## nerves_system_x86_64 v1.7.1
 
 * Improvements
   * Bump C compiler options to `-O2` from `-Os`. This provides a small, but
@@ -915,27 +919,27 @@ See the nerves_system_br and toolchain release notes for more information.
 * Updated dependencies
   * [nerves_system_br v1.7.1](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.7.1)
 
-## v1.7.0
+## nerves_system_x86_64 v1.7.0
 
  * Updated dependencies
   * [nerves_system_br v1.7.0](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.7.0)
   * Erlang 21.2.7
   * Linux 4.19.29
 
-## v1.6.3
+## nerves_system_x86_64 v1.6.3
 
  * Updated dependencies
   * [nerves_system_br v1.6.8](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.6.8)
   * Erlang 21.2.6
 
-## v1.6.2
+## nerves_system_x86_64 v1.6.2
 
 * Updated dependencies
   * [nerves_system_br v1.6.6](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.6.6)
   * Erlang 21.2.4
   * boardid 1.5.3
 
-## v1.6.1
+## nerves_system_x86_64 v1.6.1
 
 * Updated dependencies
   * [nerves_system_br v1.6.5](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.6.5)
@@ -947,7 +951,7 @@ See the nerves_system_br and toolchain release notes for more information.
 * Enhancements
   * Moved boardid config from inside erlinit.config to /etc/boardid.config
 
-## v1.6.0
+## nerves_system_x86_64 v1.6.0
 
 This pulls in a pending patch in Buildroot to update the version of
 OpenSSL from 1.0.2 to 1.1.0h. This fixes what appears to be issues with
@@ -961,12 +965,12 @@ such as ed25519 that have been added in recent Erlang releases.
   * wpa_passphrase
   * libp11 0.4.9
 
-## v1.5.1
+## nerves_system_x86_64 v1.5.1
 
 * Updated dependencies
   * [nerves_system_br v1.5.3](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.5.3)
 
-## v1.5.0
+## nerves_system_x86_64 v1.5.0
 
 This release updates the Linux kernel from 4.13 to 4.18.9.
 
@@ -975,7 +979,7 @@ This release updates the Linux kernel from 4.13 to 4.18.9.
   * Linux 4.18.9
   * Erlang 21.0.9
 
-## v1.4.0
+## nerves_system_x86_64 v1.4.0
 
 This release contains various updates to provisioning variables and data.
 
@@ -1009,7 +1013,7 @@ you will be responsible for also setting `nerves_serial_number`.
 * Updated dependencies
   * [nerves_system_br v1.4.5](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.4.5)
 
-## v1.3.0
+## nerves_system_x86_64 v1.3.0
 
 This release upgrades gcc from version 6.3.0 to 7.3.0. See the toolchain release
 notes for more information.
@@ -1018,12 +1022,12 @@ notes for more information.
   * [nerves_system_br v1.4.1](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.4.1)
   * [nerves_toolchain_x86_64_unknown_linux_musl v1.1.0](https://github.com/nerves-project/toolchains/releases/tag/v1.1.0)
 
-## v1.2.1
+## nerves_system_x86_64 v1.2.1
 
 * Updated dependencies
   * [nerves_system_br v1.3.2](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.3.2)
 
-## v1.2.0
+## nerves_system_x86_64 v1.2.0
 
 This release updates Erlang to OTP 21.0
 
@@ -1033,7 +1037,7 @@ This release updates Erlang to OTP 21.0
 * Updated dependencies
   * [nerves_system_br v1.3.0](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.3.0)
 
-## v1.1.1
+## nerves_system_x86_64 v1.1.1
 
 This release fixes some issues and adds firmware UUID support. This support can
 be used to unambiguously know what's running on a device.
@@ -1046,7 +1050,7 @@ be used to unambiguously know what's running on a device.
     of reverting to devices IDs built into the CPU or board.
   * It wasn't possible to enable QtWebEngine (needed for kiosk apps)
 
-## v1.1.0
+## nerves_system_x86_64 v1.1.0
 
 This release adds official support for provisioning serial numbers to devices.
 Other information can be provisioned in a similar manner. See the README.md for
@@ -1058,7 +1062,7 @@ link for the changes in the embedded Linux components.
 * Updated dependencies
   * [nerves_system_br v1.2.0](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.2.0)
 
-## v1.0.0
+## nerves_system_x86_64 v1.0.0
 
 This release is nearly identical to rc.1 except with the deps bump to 1.0 and
 documentation/comment updates.
@@ -1068,7 +1072,7 @@ documentation/comment updates.
   * [nerves_toolchain v1.0.0](https://github.com/nerves-project/toolchains/releases/tag/v1.0.0)
   * [nerves v1.0.0](https://github.com/nerves-project/nerves/releases/tag/1.0.0)
 
-## v1.0.0-rc.1
+## nerves_system_x86_64 v1.0.0-rc.1
 
 This release contains updates to Erlang and heart from `nerves_system_br` and
 mostly cosmetic changes to this project. The trivial `.fw` files are no longer
@@ -1078,21 +1082,21 @@ using CI, make sure to update your publish scripts.
 * Updated dependencies
   * [nerves_system_br v1.0.0-rc.2](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.0.0-rc.2)
 
-## v1.0.0-rc.0
+## nerves_system_x86_64 v1.0.0-rc.0
 
 * Updated dependencies
   * [nerves_system_br v1.0.0-rc.0](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.0.0-rc.0)
   * [nerves_toolchain v1.0.0-rc.0](https://github.com/nerves-project/toolchains/releases/tag/v1.0.0-rc.0)
   * [nerves v1.0.0-rc.0](https://github.com/nerves-project/nerves/releases/tag/1.0.0-rc.0)
 
-## v0.5.0
+## nerves_system_x86_64 v0.5.0
 
 * Updated dependencies
   * [nerves_system_br v0.17.0](https://github.com/nerves-project/nerves_system_br/releases/tag/v0.17.0)
   * [nerves_toolchain v0.13.0](https://github.com/nerves-project/toolchains/releases/tag/v0.13.0)
   * [nerves v0.9.0](https://github.com/nerves-project/nerves/releases/tag/v0.9.0)
 
-## v0.4.1
+## nerves_system_x86_64 v0.4.1
 
 * Updated dependencies
   * [nerves_system_br v0.16.4](https://github.com/nerves-project/nerves_system_br/releases/tag/v0.16.4)
@@ -1101,7 +1105,7 @@ using CI, make sure to update your publish scripts.
   * Temporarily disable the system linter since it fails and the fix requires
     some time.
 
-## v0.4.0
+## nerves_system_x86_64 v0.4.0
 
 * Updated dependencies
   * [nerves_system_br v0.16.1-2017-11](https://github.com/nerves-project/nerves_system_br/releases/tag/v0.16.1-2017-11)
@@ -1117,17 +1121,17 @@ using CI, make sure to update your publish scripts.
 
     See [fwup-revert.conf](https://github.com/nerves-project/nerves_system_rpi/blob/master/fwup-revert.conf) for more information on how fwup handles reverting.
 
-## v0.3.2
+## nerves_system_x86_64 v0.3.2
 
 * Updated dependencies
   * [toolchain v0.12.1](https://github.com/nerves-project/toolchains/releases/tag/v0.12.1)
 
-## v0.3.1
+## nerves_system_x86_64 v0.3.1
 
 * Updated dependencies
   * [nerves_system_br v0.15.1](https://github.com/nerves-project/nerves_system_br/releases/tag/v0.15.1)
 
-## v0.3.0
+## nerves_system_x86_64 v0.3.0
 
 * Updated dependencies
   * [nerves_system_br v0.15.0](https://github.com/nerves-project/nerves_system_br/releases/tag/v0.15.0)
@@ -1135,12 +1139,12 @@ using CI, make sure to update your publish scripts.
   * erlinit added aliased /dev/rootdisk* for referencing the boot disk. See the readme for more info.
   * Updated nerves to 0.8. Move nerves.exs into mix.exs
 
-## v0.2.1
+## nerves_system_x86_64 v0.2.1
 
 * Updated dependencies
   * [nerves_system_br v0.14.1](https://github.com/nerves-project/nerves_system_br/releases/tag/v0.14.1)
 
-## v0.2.0
+## nerves_system_x86_64 v0.2.0
 
 * Updated dependencies
   * [nerves_system_br v0.14.0](https://github.com/nerves-project/nerves_system_br/releases/tag/v0.14.0)
@@ -1149,6 +1153,6 @@ using CI, make sure to update your publish scripts.
     * [erlinit 1.2.0](https://github.com/nerves-project/erlinit/releases/tag/v1.2.0)
     * [nbtty 0.3.0](https://github.com/fhunleth/nbtty/releases/tag/v0.3.0)
 
-## v0.1.0
+## nerves_system_x86_64 v0.1.0
 
 * Initial release
