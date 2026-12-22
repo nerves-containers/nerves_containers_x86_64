@@ -4,6 +4,11 @@ This system has its own version numbers. When upstream releases a new version, t
 
 Before v2.0.0, this system used the version numbers of nerves_system_x86_64. Their sections keep upstream's notes and are named after it, for example `nerves_system_x86_64 v1.0.0`.
 
+## v2.0.1
+
+* Package updates
+  * Linux 6.18.70
+
 ## v2.0.0
 
 Based on [nerves_system_x86_64 v1.35.5](https://github.com/nerves-project/nerves_system_x86_64/releases/tag/v1.35.5). See its section below.
